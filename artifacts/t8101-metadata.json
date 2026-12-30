@@ -1,0 +1,1081 @@
+[
+  {
+    "path": "sptm.t8101.macho",
+    "size": 1179680,
+    "magic": "0xfeedfacf",
+    "cputype": 16777228,
+    "cpusubtype": 3221225474,
+    "arm64e": true,
+    "filetype": "2",
+    "ncmds": 13,
+    "sizeofcmds": 2128,
+    "flags": "0x200001",
+    "segments": [
+      {
+        "name": "__TEXT",
+        "vmaddr": 18446744005644402688,
+        "vmsize": 98304,
+        "fileoff": 0,
+        "filesize": 98304,
+        "maxprot": 5,
+        "initprot": 5
+      },
+      {
+        "name": "__DATA_CONST",
+        "vmaddr": 18446744005644500992,
+        "vmsize": 32768,
+        "fileoff": 98304,
+        "filesize": 32768,
+        "maxprot": 3,
+        "initprot": 3
+      },
+      {
+        "name": "__LATE_CONST",
+        "vmaddr": 18446744005644533760,
+        "vmsize": 475136,
+        "fileoff": 131072,
+        "filesize": 475136,
+        "maxprot": 3,
+        "initprot": 3
+      },
+      {
+        "name": "__TEXT_EXEC",
+        "vmaddr": 18446744005645008896,
+        "vmsize": 376832,
+        "fileoff": 606208,
+        "filesize": 376832,
+        "maxprot": 5,
+        "initprot": 5
+      },
+      {
+        "name": "__LAST",
+        "vmaddr": 18446744005645385728,
+        "vmsize": 16384,
+        "fileoff": 983040,
+        "filesize": 16384,
+        "maxprot": 3,
+        "initprot": 3
+      },
+      {
+        "name": "__DATA",
+        "vmaddr": 18446744005645402112,
+        "vmsize": 81920,
+        "fileoff": 999424,
+        "filesize": 81920,
+        "maxprot": 3,
+        "initprot": 3
+      },
+      {
+        "name": "__BOOTDATA",
+        "vmaddr": 18446744005645484032,
+        "vmsize": 98304,
+        "fileoff": 1081344,
+        "filesize": 98304,
+        "maxprot": 3,
+        "initprot": 3
+      },
+      {
+        "name": "__LINKEDIT",
+        "vmaddr": 18446744005645582336,
+        "vmsize": 16384,
+        "fileoff": 1179648,
+        "filesize": 32,
+        "maxprot": 1,
+        "initprot": 1
+      }
+    ],
+    "sections": [
+      {
+        "name": "__TEXT/__cstring",
+        "addr": 18446744005644404912,
+        "size": 77191,
+        "offset": 2224
+      },
+      {
+        "name": "__TEXT/__const",
+        "addr": 18446744005644482112,
+        "size": 2604,
+        "offset": 79424
+      },
+      {
+        "name": "__TEXT/__binname",
+        "addr": 18446744005644484716,
+        "size": 64,
+        "offset": 82028
+      },
+      {
+        "name": "__TEXT/__chain_starts",
+        "addr": 18446744005644484780,
+        "size": 20,
+        "offset": 82092
+      },
+      {
+        "name": "__DATA_CONST/__const",
+        "addr": 18446744005644500992,
+        "size": 29840,
+        "offset": 98304
+      },
+      {
+        "name": "__LATE_CONST/__late_const",
+        "addr": 18446744005644533760,
+        "size": 460864,
+        "offset": 131072
+      },
+      {
+        "name": "__TEXT_EXEC/__text",
+        "addr": 18446744005645008896,
+        "size": 354132,
+        "offset": 606208
+      },
+      {
+        "name": "__TEXT_EXEC/__exc",
+        "addr": 18446744005645369344,
+        "size": 8192,
+        "offset": 966656
+      },
+      {
+        "name": "__LAST/__pinst",
+        "addr": 18446744005645385728,
+        "size": 12,
+        "offset": 983040
+      },
+      {
+        "name": "__DATA/__data",
+        "addr": 18446744005645402112,
+        "size": 15,
+        "offset": 999424
+      },
+      {
+        "name": "__DATA/__auth_ptr",
+        "addr": 18446744005645402128,
+        "size": 24,
+        "offset": 999440
+      },
+      {
+        "name": "__DATA/__bss",
+        "addr": 18446744005645402240,
+        "size": 24496,
+        "offset": 999552
+      },
+      {
+        "name": "__DATA/__common",
+        "addr": 18446744005645426752,
+        "size": 45704,
+        "offset": 1024064
+      },
+      {
+        "name": "__BOOTDATA/__data",
+        "addr": 18446744005645484032,
+        "size": 98304,
+        "offset": 1081344
+      }
+    ],
+    "load_commands": [
+      {
+        "index": 0,
+        "offset": 32,
+        "cmd": 25,
+        "cmdsize": 392,
+        "segment": "__TEXT"
+      },
+      {
+        "index": 1,
+        "offset": 424,
+        "cmd": 25,
+        "cmdsize": 152,
+        "segment": "__DATA_CONST"
+      },
+      {
+        "index": 2,
+        "offset": 576,
+        "cmd": 25,
+        "cmdsize": 152,
+        "segment": "__LATE_CONST"
+      },
+      {
+        "index": 3,
+        "offset": 728,
+        "cmd": 25,
+        "cmdsize": 232,
+        "segment": "__TEXT_EXEC"
+      },
+      {
+        "index": 4,
+        "offset": 960,
+        "cmd": 25,
+        "cmdsize": 152,
+        "segment": "__LAST"
+      },
+      {
+        "index": 5,
+        "offset": 1112,
+        "cmd": 25,
+        "cmdsize": 392,
+        "segment": "__DATA"
+      },
+      {
+        "index": 6,
+        "offset": 1504,
+        "cmd": 25,
+        "cmdsize": 152,
+        "segment": "__BOOTDATA"
+      },
+      {
+        "index": 7,
+        "offset": 1656,
+        "cmd": 25,
+        "cmdsize": 72,
+        "segment": "__LINKEDIT"
+      },
+      {
+        "index": 8,
+        "offset": 1728,
+        "cmd": 2,
+        "cmdsize": 24,
+        "symoff": 1179648,
+        "nsyms": 1,
+        "stroff": 1179664,
+        "strsize": 16
+      },
+      {
+        "index": 9,
+        "offset": 1752,
+        "cmd": 11,
+        "cmdsize": 80
+      },
+      {
+        "index": 10,
+        "offset": 1832,
+        "cmd": 27,
+        "cmdsize": 24,
+        "uuid": "1693386c1f3a346b906d804e7138b2f1"
+      },
+      {
+        "index": 11,
+        "offset": 1856,
+        "cmd": 42,
+        "cmdsize": 16
+      },
+      {
+        "index": 12,
+        "offset": 1872,
+        "cmd": 5,
+        "cmdsize": 288
+      }
+    ],
+    "uuid": "1693386c1f3a346b906d804e7138b2f1",
+    "symbol_table": {
+      "symoff": 1179648,
+      "nsyms": 1,
+      "stroff": 1179664,
+      "strsize": 16
+    },
+    "symbol_count": 1,
+    "symbol_names": [
+      "__start"
+    ],
+    "candidate_symbols": [],
+    "candidate_strings": [
+      {
+        "offset": 5066,
+        "text": "%s: FTE %p should be held exclusive by sptm_retype()"
+      },
+      {
+        "offset": 5119,
+        "text": "perform_gmmu_tlbi_if_needed"
+      },
+      {
+        "offset": 5147,
+        "text": "%s: Only CPU pages may need a GMMU TLBI on retype"
+      },
+      {
+        "offset": 6719,
+        "text": "uat_retype_in"
+      },
+      {
+        "offset": 6733,
+        "text": "retype_params.type"
+      },
+      {
+        "offset": 6752,
+        "text": "%s: retyping from XNU_IOMMU but not to XNU_DEFAULT %s"
+      },
+      {
+        "offset": 6806,
+        "text": "uat_retype_out"
+      },
+      {
+        "offset": 6949,
+        "text": "issue-gmmu-tlbis-at-retype"
+      },
+      {
+        "offset": 23061,
+        "text": "dart_check_restrictions"
+      },
+      {
+        "offset": 23085,
+        "text": "dart_common.c"
+      },
+      {
+        "offset": 23172,
+        "text": "dart-mapper"
+      },
+      {
+        "offset": 23184,
+        "text": "%s: SID missing or invalid size for dart-mapper"
+      },
+      {
+        "offset": 23232,
+        "text": "dart_register_iommu_restriction"
+      },
+      {
+        "offset": 23288,
+        "text": "%s: dart-id missing or invalid size for dart-mapper"
+      },
+      {
+        "offset": 23340,
+        "text": "%s: DART id %x out of range"
+      },
+      {
+        "offset": 23368,
+        "text": "%s: dart is missing the \"compatible\" property for dart-mapper"
+      },
+      {
+        "offset": 23430,
+        "text": "dart,t8110"
+      },
+      {
+        "offset": 23441,
+        "text": "dart,gen3"
+      },
+      {
+        "offset": 23451,
+        "text": "dart,t6000"
+      },
+      {
+        "offset": 23462,
+        "text": "%s: Unable to set up DART restriction for unsupported DART type "
+      },
+      {
+        "offset": 23531,
+        "text": "dart_compatible_to_iommu_id"
+      },
+      {
+        "offset": 28212,
+        "text": "VIOLATION_ILLEGAL_RETYPE"
+      },
+      {
+        "offset": 28237,
+        "text": "VIOLATION_ILLEGAL_RETYPE_PINNED"
+      },
+      {
+        "offset": 33727,
+        "text": "%s: Attempted to update PAPT permissions outside of a retype() o"
+      },
+      {
+        "offset": 34756,
+        "text": "bootstrap_retype_frames"
+      },
+      {
+        "offset": 34780,
+        "text": "%s: Attempted to retype a non-managed frame %p %u"
+      },
+      {
+        "offset": 34830,
+        "text": "%s: Range overflow while attempting to retype frames %p %u"
+      },
+      {
+        "offset": 35652,
+        "text": "bootstrap_retype_papt_range"
+      },
+      {
+        "offset": 35680,
+        "text": "%s: attempt to bootstrap-retype via alias PAPT range %s"
+      },
+      {
+        "offset": 40712,
+        "text": "cpu_root_table_retype_in"
+      },
+      {
+        "offset": 40742,
+        "text": "%s: Unexpected [new_type] while retyping page: %s"
+      },
+      {
+        "offset": 40876,
+        "text": "cpu_root_table_retype_out"
+      },
+      {
+        "offset": 41007,
+        "text": "%s: Unexpected [fte->type] while retyping page: %s"
+      },
+      {
+        "offset": 41108,
+        "text": "xnu_subpage_user_root_tables_retype_out"
+      },
+      {
+        "offset": 41260,
+        "text": "xnu_iommu_retype_out"
+      },
+      {
+        "offset": 41325,
+        "text": "xnu_tag_storage_retype_in"
+      },
+      {
+        "offset": 41351,
+        "text": "xnu_tag_storage_retype_out"
+      },
+      {
+        "offset": 41485,
+        "text": "cpu_page_table_retype_out"
+      },
+      {
+        "offset": 41579,
+        "text": "xnu_generic_retype_out"
+      },
+      {
+        "offset": 41739,
+        "text": "%s: Unexpected write/exec refcount found while retyping an XNU_R"
+      },
+      {
+        "offset": 41826,
+        "text": "xnu_rozone_retype_out"
+      },
+      {
+        "offset": 41973,
+        "text": "xnu_exec_retype_out"
+      },
+      {
+        "offset": 42051,
+        "text": "sk_types_retype_out"
+      },
+      {
+        "offset": 42138,
+        "text": "validate_t8020dart_smmu_window"
+      },
+      {
+        "offset": 42169,
+        "text": "t8020dart_validation.c"
+      },
+      {
+        "offset": 42199,
+        "text": "validate_t8020dart_err_mask"
+      },
+      {
+        "offset": 42236,
+        "text": "validate_t8020dart_smmu_err_mask"
+      },
+      {
+        "offset": 42269,
+        "text": "validate_t8020dart_perf_mask"
+      },
+      {
+        "offset": 42308,
+        "text": "validate_t8020dart_smmu_perf_mask"
+      },
+      {
+        "offset": 42342,
+        "text": "SPTM_T8020_DART_MAP_TABLE"
+      },
+      {
+        "offset": 42368,
+        "text": "SPTM_T8020_DART_UNMAP_TABLE"
+      },
+      {
+        "offset": 42396,
+        "text": "SPTM_T8020_DART_MAP"
+      },
+      {
+        "offset": 42416,
+        "text": "SPTM_T8020_DART_UNMAP"
+      },
+      {
+        "offset": 42438,
+        "text": "SPTM_T8020_DART_POWERDOWN"
+      },
+      {
+        "offset": 42464,
+        "text": "SPTM_T8020_DART_POWERUP"
+      },
+      {
+        "offset": 42488,
+        "text": "SPTM_T8020_DART_INIT"
+      },
+      {
+        "offset": 42509,
+        "text": "SPTM_T8020_DART_DISABLE_TRANSLATION"
+      },
+      {
+        "offset": 42545,
+        "text": "SPTM_T8020_DART_ENABLE_TRANSLATION"
+      },
+      {
+        "offset": 42580,
+        "text": "SPTM_T8020_DART_CLEAR_ERR"
+      },
+      {
+        "offset": 42606,
+        "text": "SPTM_T8020_DART_CLEAR_PERF_INTERRUPTS"
+      },
+      {
+        "offset": 42644,
+        "text": "SPTM_T8020_DART_CLEAR_ALL_INTERRUPTS"
+      },
+      {
+        "offset": 42681,
+        "text": "SPTM_T8020_DART_QUERY_TLB"
+      },
+      {
+        "offset": 42707,
+        "text": "SPTM_T8020_DART_SET_SMMU_WINDOW"
+      },
+      {
+        "offset": 42739,
+        "text": "SPTM_T8020_DART_CLEAR_SMMU_ERR"
+      },
+      {
+        "offset": 42770,
+        "text": "SPTM_T8020_DART_CLEAR_SMMU_PERF_INTERRUPTS"
+      },
+      {
+        "offset": 42813,
+        "text": "t8020dart"
+      },
+      {
+        "offset": 42823,
+        "text": "VIOLATION_T8020_DART_RACE"
+      },
+      {
+        "offset": 42849,
+        "text": "VIOLATION_T8020_DART_SID_RACE"
+      },
+      {
+        "offset": 42879,
+        "text": "VIOLATION_T8020_DART_INVALID_RETYPE_NEW_TYPE"
+      },
+      {
+        "offset": 42924,
+        "text": "VIOLATION_T8020_DART_INVALID_LEVEL"
+      },
+      {
+        "offset": 42959,
+        "text": "VIOLATION_T8020_DART_INVALID_RETYPE_LEVEL"
+      },
+      {
+        "offset": 43001,
+        "text": "VIOLATION_T8020_DART_INVALID_TSD_LEVEL"
+      },
+      {
+        "offset": 43040,
+        "text": "VIOLATION_T8020_DART_INVALID_DART_ID"
+      },
+      {
+        "offset": 43077,
+        "text": "VIOLATION_T8020_DART_INVALID_RETYPE_DART_ID"
+      },
+      {
+        "offset": 43121,
+        "text": "VIOLATION_T8020_DART_INVALID_TSD_DART_ID"
+      },
+      {
+        "offset": 43162,
+        "text": "VIOLATION_T8020_DART_INVALID_SID"
+      },
+      {
+        "offset": 43195,
+        "text": "VIOLATION_T8020_DART_INVALID_RETYPE_SID"
+      },
+      {
+        "offset": 43235,
+        "text": "VIOLATION_T8020_DART_INVALID_TSD_SID"
+      },
+      {
+        "offset": 43272,
+        "text": "VIOLATION_T8020_DART_INVALID_NBYTES"
+      },
+      {
+        "offset": 43308,
+        "text": "VIOLATION_T8020_DART_INVALID_MAP_OPTION"
+      },
+      {
+        "offset": 43348,
+        "text": "VIOLATION_T8020_DART_INVALID_DVA"
+      },
+      {
+        "offset": 43381,
+        "text": "VIOLATION_T8020_DART_INVALID_DVA_END"
+      },
+      {
+        "offset": 43418,
+        "text": "VIOLATION_T8020_DART_INVALID_FTE_TYPE"
+      },
+      {
+        "offset": 43456,
+        "text": "VIOLATION_T8020_DART_INVALID_TARGET_LEVEL_TTE"
+      },
+      {
+        "offset": 43502,
+        "text": "VIOLATION_T8020_DART_INVALID_INTERMEDIATE_LEVEL_TTE"
+      },
+      {
+        "offset": 43554,
+        "text": "VIOLATION_T8020_DART_INVALID_PTE_REMAP"
+      },
+      {
+        "offset": 43593,
+        "text": "VIOLATION_T8020_DART_PROT_MISMATCH"
+      },
+      {
+        "offset": 43628,
+        "text": "VIOLATION_T8020_DART_INVALID_DART_INSTANCE"
+      },
+      {
+        "offset": 43671,
+        "text": "VIOLATION_T8020_DART_INVALID_POWER_STATE"
+      },
+      {
+        "offset": 43712,
+        "text": "VIOLATION_T8020_DART_INVALID_ERR_MASK"
+      },
+      {
+        "offset": 43750,
+        "text": "VIOLATION_T8020_DART_INVALID_HARDWARE_VERSION"
+      },
+      {
+        "offset": 43796,
+        "text": "VIOLATION_T8020_DART_INVALID_SMMU_WINDOW"
+      },
+      {
+        "offset": 43837,
+        "text": "VIOLATION_T8020_DART_INVALID_STT_DEPTH"
+      },
+      {
+        "offset": 43876,
+        "text": "VIOLATION_T8020_DART_INVALID_STT_INDEX"
+      },
+      {
+        "offset": 43915,
+        "text": "VIOLATION_T8020_DART_FREE_TABLE_IN_USE"
+      },
+      {
+        "offset": 43954,
+        "text": "VIOLATION_T8020_DART_UNPERMITTED_TLIMIT_CLAMP"
+      },
+      {
+        "offset": 44000,
+        "text": "VIOLATION_T8020_DART_MULTIPLE_MAP_TABLE"
+      },
+      {
+        "offset": 44040,
+        "text": "VIOLATION_T8020_DART_SID_ACCESS_DENIED"
+      },
+      {
+        "offset": 44079,
+        "text": "VIOLATION_T8020_DART_INVALID_SK_POLLER"
+      },
+      {
+        "offset": 44118,
+        "text": "VIOLATION_T8020_DART_INVALID_ADDRESS"
+      },
+      {
+        "offset": 44155,
+        "text": "VIOLATION_T8020_DART_INVALID_PTE"
+      },
+      {
+        "offset": 44188,
+        "text": "VIOLATION_T8020_DART_INVALID_MAPPING"
+      },
+      {
+        "offset": 44225,
+        "text": "VIOLATION_T8020_DART_INVALID_UNMAP"
+      },
+      {
+        "offset": 44260,
+        "text": "VIOLATION_T8020_DART_INVALID_TLB_OP_INDEX"
+      },
+      {
+        "offset": 44302,
+        "text": "VIOLATION_T8020_DART_PS_WR_DIS_RACE"
+      },
+      {
+        "offset": 44338,
+        "text": "VIOLATION_T8020_DART_SID_TRANSLATION_DISABLED"
+      },
+      {
+        "offset": 44448,
+        "text": "CB/TemporaryDirectory.asUwTj/Sources/SPTM/sptm/iommu/dart/t8020d"
+      },
+      {
+        "offset": 44518,
+        "text": "%s: dart %s:%s:%d: %s == NULL"
+      },
+      {
+        "offset": 44548,
+        "text": "t8020dart_bootstrap_sid"
+      },
+      {
+        "offset": 44584,
+        "text": "%s: dart %p (%s:%u): SID 0 is invalid with Dynamic SID Assignmen"
+      },
+      {
+        "offset": 44650,
+        "text": "%s: dart %p (%s:%u): Invalid SID (%u) configured as bypass"
+      },
+      {
+        "offset": 44709,
+        "text": "%s: dart %p (%s:%u): SID %u: remap and bypass are mutually exclu"
+      },
+      {
+        "offset": 44788,
+        "text": "%s: dart %p (%s:%u): pt-region-%d incorrectly sized"
+      },
+      {
+        "offset": 44840,
+        "text": "%s: dart %p (%s:%u): SID %u: page table carveout not page-aligne"
+      },
+      {
+        "offset": 44906,
+        "text": "%s: dart %p (%s:%u): overflow"
+      },
+      {
+        "offset": 44936,
+        "text": "%s: dart %p (%s:%u): SID %u: page table carveout size not page-a"
+      },
+      {
+        "offset": 45007,
+        "text": "%s: dart %p (%s:%u): carveout pages %zu must be < %u"
+      },
+      {
+        "offset": 45060,
+        "text": "t8020dart_bootstrap_sids"
+      },
+      {
+        "offset": 45085,
+        "text": "%s: dart %p (%s:%u): Invalid bypass mask: %#llx"
+      },
+      {
+        "offset": 45133,
+        "text": "bypass-address"
+      },
+      {
+        "offset": 45148,
+        "text": "%s: dart %p (%s:%u): bypass not supported with Dynamic SID Assig"
+      },
+      {
+        "offset": 45224,
+        "text": "%s: dart %p (%s:%u): SID Remap incompatible with Dynamic SID Ass"
+      },
+      {
+        "offset": 45296,
+        "text": "%s: dart %p (%s:%u): Malformed 'remap' property"
+      },
+      {
+        "offset": 45344,
+        "text": "%s: dart %p (%s:%u): remap %u -> %u is greater than max SID %u"
+      },
+      {
+        "offset": 45407,
+        "text": "%s: dart %p (%s:%u): Remap src SID %u already remapped to %u"
+      },
+      {
+        "offset": 45468,
+        "text": "%s: dart %p (%s:%u): Remap dst SID %u already remapped to %u"
+      },
+      {
+        "offset": 45529,
+        "text": "%s: dart %p (%s:%u): SID %u: SID remapped to itself: %#x"
+      },
+      {
+        "offset": 45586,
+        "text": "%s: dart %p (%s:%u): Bypassed SID remap %u->%u"
+      },
+      {
+        "offset": 45638,
+        "text": "%s: dart %p (%s:%u): missing %s property"
+      },
+      {
+        "offset": 45679,
+        "text": "%s: dart %p (%s:%u): incorrect sid mask 0x%llx"
+      },
+      {
+        "offset": 45744,
+        "text": "%s: dart %p (%s:%u):  sid mask override is not a multiple of uin"
+      },
+      {
+        "offset": 45817,
+        "text": "%s: dart %p (%s:%u): Invalid SID mask: 0x%#016llx 0x%#016llx 0x%"
+      },
+      {
+        "offset": 45889,
+        "text": "%s: dart %p (%s:%u): SID remap %u->%u invalid target"
+      },
+      {
+        "offset": 45942,
+        "text": "sptm_t8020dart_map_table"
+      },
+      {
+        "offset": 45967,
+        "text": "t8020dart.c"
+      },
+      {
+        "offset": 46006,
+        "text": "dart_id"
+      },
+      {
+        "offset": 46110,
+        "text": "sptm_t8020dart_unmap_table"
+      },
+      {
+        "offset": 46174,
+        "text": "sptm_t8020dart_map"
+      },
+      {
+        "offset": 46215,
+        "text": "%s: dart %p (%s:%u): The scratch size requested must be <= SPTM_"
+      },
+      {
+        "offset": 46381,
+        "text": "sptm_t8020dart_unmap"
+      },
+      {
+        "offset": 46419,
+        "text": "%s: dart %p (%s:%u): t8020dart invalid lock state"
+      },
+      {
+        "offset": 46469,
+        "text": "t8020dart_reg_lock_is_supported"
+      },
+      {
+        "offset": 46501,
+        "text": "sptm_t8020dart_init"
+      },
+      {
+        "offset": 46521,
+        "text": "sptm_t8020dart_powerup"
+      },
+      {
+        "offset": 46544,
+        "text": "%s: dart %p (%s:%u):  SMMU instance %u inconsistent lock state"
+      },
+      {
+        "offset": 46607,
+        "text": "%s: dart %p (%s:%u): inconsistent DART/SMMU lock state"
+      },
+      {
+        "offset": 46662,
+        "text": "sptm_t8020dart_powerdown"
+      },
+      {
+        "offset": 46687,
+        "text": "sptm_t8020dart_set_smmu_window"
+      },
+      {
+        "offset": 46718,
+        "text": "sptm_t8020dart_clear_err"
+      },
+      {
+        "offset": 46743,
+        "text": "sptm_t8020dart_smmu_clear_err"
+      },
+      {
+        "offset": 46773,
+        "text": "sptm_t8020dart_clear_perf_interrupts"
+      },
+      {
+        "offset": 46810,
+        "text": "sptm_t8020dart_smmu_clear_perf_interrupts"
+      },
+      {
+        "offset": 46852,
+        "text": "sptm_t8020dart_disable_translation"
+      },
+      {
+        "offset": 46887,
+        "text": "sptm_t8020dart_enable_translation"
+      },
+      {
+        "offset": 46921,
+        "text": "t8020dart_read_dart_reg"
+      },
+      {
+        "offset": 46945,
+        "text": "%s: dart %p (%s:%u): Invalid DART instance %u"
+      },
+      {
+        "offset": 46991,
+        "text": "t8020dart_read_smmu_reg"
+      },
+      {
+        "offset": 47015,
+        "text": "%s: dart %p (%s:%u): Invalid SMMU instance %u"
+      },
+      {
+        "offset": 47061,
+        "text": "%s: dart %p (%s:%u): Invalid DAPF instance %u"
+      },
+      {
+        "offset": 47107,
+        "text": "t8020dart_write_dart_reg"
+      },
+      {
+        "offset": 47132,
+        "text": "t8020dart_write_smmu_reg"
+      },
+      {
+        "offset": 47157,
+        "text": "t8020dart_write_dapf_reg"
+      },
+      {
+        "offset": 47182,
+        "text": "t8020dart_verify_dapf_reg"
+      },
+      {
+        "offset": 47208,
+        "text": "%s: dart %p (%s:%u): DART instance %u: Attempt to modify locked "
+      },
+      {
+        "offset": 47294,
+        "text": "t8020dart_verify_dart_reg"
+      },
+      {
+        "offset": 47320,
+        "text": "t8020dart_verify_smmu_reg"
+      },
+      {
+        "offset": 47346,
+        "text": "t8020dart_sid_is_valid"
+      },
+      {
+        "offset": 47369,
+        "text": "t8020dart_addr_to_tte_phy"
+      },
+      {
+        "offset": 47400,
+        "text": "t8020dart_addr_to_page"
+      },
+      {
+        "offset": 47449,
+        "text": "t8020dart_retype_in"
+      },
+      {
+        "offset": 47478,
+        "text": "t8020dart_new_sid"
+      },
+      {
+        "offset": 47496,
+        "text": "%s: dart %p (%s:%u): invalid SID %u"
+      },
+      {
+        "offset": 47532,
+        "text": "%s: dart %p (%s:%u): SID %u already allocated"
+      },
+      {
+        "offset": 47578,
+        "text": "t8020dart_get_sid_property"
+      },
+      {
+        "offset": 47611,
+        "text": "%s: dart %s:%s:%d: invalid %s size %u"
+      },
+      {
+        "offset": 47649,
+        "text": "t8020dart_validate_carveout_table"
+      },
+      {
+        "offset": 47683,
+        "text": "%s: dart %p (%s:%u): SID %u level %hhu table PA %#llx falls outs"
+      },
+      {
+        "offset": 47800,
+        "text": "t8020dart_carveout_phys_to_papt"
+      },
+      {
+        "offset": 47832,
+        "text": "%s: dart %p (%s:%u): Unable to convert carveout physical address"
+      },
+      {
+        "offset": 47912,
+        "text": "dart_assert_prop_size"
+      },
+      {
+        "offset": 47939,
+        "text": "%s: dart %s:%s:%d: state %p (%s:%u): expected size %u for '%s', "
+      },
+      {
+        "offset": 48016,
+        "text": "%s: dart %s:%s:%d: error getting SecureDT"
+      },
+      {
+        "offset": 48058,
+        "text": "t8020dart_bootstrap"
+      },
+      {
+        "offset": 48086,
+        "text": "%s: dart %s:%s:%d: error %d looking up %s"
+      },
+      {
+        "offset": 48142,
+        "text": "%s: dart %s:%s:%d: unexpected size for 'debug-enabled'"
+      },
+      {
+        "offset": 48208,
+        "text": "dart,t8020"
+      },
+      {
+        "offset": 48219,
+        "text": "t8020dart_bootstrap_instance"
+      },
+      {
+        "offset": 48248,
+        "text": "dart-id"
+      },
+      {
+        "offset": 48256,
+        "text": "%s: dart %s:%s:%d: error %d getting dart-id"
+      },
+      {
+        "offset": 48300,
+        "text": "%s: dart %s:%s:%d: expected size %zu for '%s', but it is %u"
+      },
+      {
+        "offset": 48360,
+        "text": "%s: dart %s:%s:%d: error %d invalid DART ID: %u"
+      },
+      {
+        "offset": 48408,
+        "text": "%s: dart %s:%s:%d: DART ID %u used twice"
+      },
+      {
+        "offset": 48449,
+        "text": "%s: dart %s:%s:%d: error %d getting name"
+      },
+      {
+        "offset": 48506,
+        "text": "dart-sep"
+      },
+      {
+        "offset": 48599,
+        "text": "%s: dart %p (%s:%u): Start of the VM reserve space must be less "
+      },
+      {
+        "offset": 48677,
+        "text": "dart-options"
+      },
+      {
+        "offset": 48700,
+        "text": "%s: dart %p (%s:%u): sid-count %u is greater than max permitted "
+      },
+      {
+        "offset": 48822,
+        "text": "%s: dart %p (%s:%u): t8020dart: Can't ignore lock validation"
+      },
+      {
+        "offset": 48927,
+        "text": "bypass"
+      },
+      {
+        "offset": 48934,
+        "text": "%s: dart %p (%s:%u):  Bypass and Dynamic SIDs are mutually exclu"
+      }
+    ]
+  }
+]

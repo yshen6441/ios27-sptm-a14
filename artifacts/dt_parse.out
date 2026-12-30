@@ -1,0 +1,282 @@
+# DeviceTree knobs — DeviceTree.d52gap.bin
+blob 247756 B, parsed 247756 B, 337 nodes -> DeviceTree.d52gap.dtree.json
+
+## /device-tree/chosen
+- name = chosen
+- txm-secure-channel = {'u32': 1, 'hex': '0x1'}
+
+## /device-tree/arm-io
+- compatible = arm-io,t8101
+- iommu-present = 
+- name = arm-io
+- reg = [{'hex': '0x210f00000'}, {'hex': '0x2000'}, {'hex': '0x211f00000'}, {'hex': '0x2000'}, {'hex': '0x210050000'}, {'hex': '0x2000'}, {'hex': '0x210150000'}, {'hex': '0x2000'}, {'hex': '0x210250000'}, {'hex': '0x2000'}, {'hex': '0x210350000'}, {'hex': '0x2000'}, {'hex': '0x211050000'}, {'hex': '0x2000'}, {'hex': '0x211150000'}, {'hex': '0x2000'}]
+
+## /device-tree/arm-io/aes
+- compatible = aes,s8000
+- iommu-parent = {'u32': 98, 'hex': '0x62'}
+- name = {'u32': 7562593, 'hex': '0x736561'}
+- reg = [{'hex': '0x3500c000'}, {'hex': '0x4000'}, {'hex': '0x3d2d0000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/aop
+- compatible = iop,ascwrap-v4
+- iommu-parent = {'u32': 77, 'hex': '0x4d'}
+- name = {'u32': 7368545, 'hex': '0x706f61'}
+- reg = [{'hex': '0x4a400000'}, {'hex': '0x6c000'}, {'hex': '0x4a050000'}, {'hex': '0x4000'}, {'hex': '0x4ac00000'}, {'hex': '0x1e0000'}, {'hex': '0x3d2a8000'}, {'hex': '0x8'}]
+
+## /device-tree/arm-io/aop/iop-aop-nub/rose
+- iommu-parent = {'u32': 79, 'hex': '0x4f'}
+- name = rose
+
+## /device-tree/arm-io/dart-aop
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-aop
+- reg = [{'hex': '0x4a808000'}, {'hex': '0x4000'}, {'hex': '0x4a80c000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/pmp
+- compatible = iop,ascwrap-v4
+- iommu-parent = {'u32': 86, 'hex': '0x56'}
+- name = {'u32': 7368048, 'hex': '0x706d70'}
+- reg = [{'hex': '0x3bc00000'}, {'hex': '0x60000'}, {'hex': '0x3b850000'}, {'hex': '0x200000'}, {'hex': '0x3b500000'}, {'hex': '0x80000'}, {'hex': '0x3b3d0000'}, {'hex': '0x4000'}, {'hex': '0x24000'}, {'hex': '0x4000'}, {'hex': '0x64000'}, {'hex': '0x4000'}, {'hex': '0xa4000'}, {'hex': '0x4000'}, {'hex': '0xe4000'}, {'hex': '0x4000'}, {'hex': '0x158000'}, {'hex': '0x4000'}, {'hex': '0x204000'}, {'hex': '0x4000'}, {'hex': '0x244000'}, {'hex': '0x4000'}, {'hex': '0x284000'}, {'hex': '0x4000'}, {'hex': '0x2c4000'}, {'hex': '0x4000'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x4d10000'}, {'hex': '0x4000'}, {'hex': '0x10058000'}, {'hex': '0x4000'}, {'hex': '0x10158000'}, {'hex': '0x4000'}, {'hex': '0x10258000'}, {'hex': '0x4000'}, {'hex': '0x10358000'}, {'hex': '0x4000'}, {'hex': '0x10e20000'}, {'hex': '0x60000'}, {'hex': '0x10e48000'}, {'hex': '0x4000'}, {'hex': '0x11058000'}, {'hex': '0x4000'}, {'hex': '0x11158000'}, {'hex': '0x4000'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x11e20000'}, {'hex': '0x60000'}, {'hex': '0x11e48000'}, {'hex': '0x4000'}, {'hex': '0x3d100000'}, {'hex': '0x14000'}, {'hex': '0x3d128000'}, {'hex': '0x30000'}, {'hex': '0x3d0d8000'}, {'hex': '0x4000'}, {'hex': '0x6b90c000'}, {'hex': '0x4000'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x170000'}, {'hex': '0x4000'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x3c100000'}, {'hex': '0x4000'}, {'hex': '0x4e20000'}, {'hex': '0x4000'}, {'hex': '0x11ee0000'}, {'hex': '0x8000'}, {'hex': '0x11ee8000'}, {'hex': '0x8000'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x10ee0000'}, {'hex': '0x8000'}, {'hex': '0x4d80000'}, {'hex': '0x8000'}]
+
+## /device-tree/arm-io/dart-pmp
+- compatible = dart,t8020
+- dart-options = {'u32': 13, 'hex': '0xd'}
+- name = dart-pmp
+- reg = [{'hex': '0x3b300000'}, {'hex': '0x4000'}, {'hex': '0x3b304000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/sep
+- compatible = iop-sep,ascwrap-v4
+- iommu-parent = {'u32': 92, 'hex': '0x5c'}
+- name = {'u32': 7366003, 'hex': '0x706573'}
+- reg = [{'hex': '0x42400000'}, {'hex': '0x6c000'}, {'hex': '0x42050000'}, {'hex': '0x60000'}]
+
+## /device-tree/arm-io/dart-sep
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-sep
+- reg = [{'hex': '0x412c0000'}, {'hex': '0x4000'}]
+- txm-secure-channel-base = {'u64': 16384, 'hex': '0x4000'}
+- txm-secure-channel-size = {'u64': 16384, 'hex': '0x4000'}
+
+## /device-tree/arm-io/sio
+- compatible = iop,ascwrap-v4
+- iommu-parent = {'u32': 97, 'hex': '0x61'}
+- name = {'u32': 7301491, 'hex': '0x6f6973'}
+- reg = [{'hex': '0x36400000'}, {'hex': '0x6c000'}, {'hex': '0x36050000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dart-sio
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-sio
+- reg = [{'hex': '0x35004000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/ans
+- compatible = iop,ascwrap-v4
+- iommu-parent = {'u32': 102, 'hex': '0x66'}
+- name = {'u32': 7564897, 'hex': '0x736e61'}
+- reg = [{'hex': '0x77400000'}, {'hex': '0x6c000'}, {'hex': '0x77050000'}, {'hex': '0x4000'}, {'hex': '0x0'}, {'hex': '0x0'}, {'hex': '0x7bcc0000'}, {'hex': '0x60000'}, {'hex': '0x79000000'}, {'hex': '0x1000000'}, {'hex': '0x7bb90000'}, {'hex': '0x8000'}, {'hex': '0x7bd47c00'}, {'hex': '0x4000'}, {'hex': '0x7bd60000'}, {'hex': '0x8000'}, {'hex': '0x7bd70000'}, {'hex': '0x8000'}]
+
+## /device-tree/arm-io/rsm
+- compatible = rsm,t8101
+- iommu-parent = {'u32': 112, 'hex': '0x70'}
+- name = {'u32': 7172978, 'hex': '0x6d7372'}
+- reg = [{'hex': '0x3d325000'}, {'hex': '0x4000'}, {'hex': '0x3d003100'}, {'hex': '0x14'}]
+
+## /device-tree/arm-io/dart-rsm
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-rsm
+- reg = [{'hex': '0x3d33c000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dart-usb
+- compatible = dart,t8020
+- dart-options = {'u32': 7, 'hex': '0x7'}
+- name = dart-usb
+- reg = [{'hex': '0x39024000'}, {'hex': '0x4000'}, {'hex': '0x39028000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/usb-drd
+- compatible = {'bytes': 42, 'hex64': '7573622d6472642c7438313031007573622d6472642c7438303330007573622d6472642c743830323700'}
+- iommu-parent = {'u32': 143, 'hex': '0x8f'}
+- name = {'u64': 28273272254788469, 'hex': '0x6472642d627375'}
+- reg = [{'hex': '0x39010000'}, {'hex': '0x10000'}, {'hex': '0x39020000'}, {'hex': '0x4000'}, {'hex': '0x3901c000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/disp0
+- compatible = disp0,t8101
+- iommu-parent = {'u64': 652835029143, 'hex': '0x9800000097'}
+- name = disp0
+- reg = [{'hex': '0x30000000'}, {'hex': '0x370000'}, {'hex': '0x30720000'}, {'hex': '0x4000'}, {'hex': '0x30740000'}, {'hex': '0x4000'}, {'hex': '0x30744000'}, {'hex': '0x4000'}, {'hex': '0x30800000'}, {'hex': '0x800000'}, {'hex': '0x3b3d0000'}, {'hex': '0x4000'}, {'hex': '0x3b738000'}, {'hex': '0x1000'}, {'hex': '0x3bc3c000'}, {'hex': '0x1000'}]
+
+## /device-tree/arm-io/dart-dcp
+- compatible = dart,t8020
+- dart-options = {'u32': 69, 'hex': '0x45'}
+- name = dart-dcp
+- reg = [{'hex': '0x3070c000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dart-disp0
+- compatible = dart,t8020
+- dart-options = {'u32': 69, 'hex': '0x45'}
+- name = dart-disp0
+- reg = [{'hex': '0x30704000'}, {'hex': '0x4000'}, {'hex': '0x30700000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/scaler0
+- compatible = {'bytes': 29, 'hex64': '7363616c65722c7438313031007363616c65722c73356c383936307800'}
+- direct-dart-power = {'u32': 1, 'hex': '0x1'}
+- iommu-parent = {'u64': 674309865628, 'hex': '0x9d0000009c'}
+- name = {'u64': 13636578817696627, 'hex': '0x3072656c616373'}
+- reg = [{'hex': '0x63000000'}, {'hex': '0x28000'}, {'hex': '0x63210000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dart-scaler
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-scaler
+- reg = [{'hex': '0x63200000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/jpeg0
+- compatible = {'bytes': 25, 'hex64': '6a7065672c7438313031006a7065672c73356c383932307800'}
+- iommu-parent = {'u32': 160, 'hex': '0xa0'}
+- name = jpeg0
+- reg = [{'hex': '0x65000000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dart-jpeg0
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-jpeg0
+- reg = [{'hex': '0x65004000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/jpeg1
+- compatible = {'bytes': 25, 'hex64': '6a7065672c7438313031006a7065672c73356c383932307800'}
+- iommu-parent = {'u32': 163, 'hex': '0xa3'}
+- name = jpeg1
+- reg = [{'hex': '0x65008000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dart-jpeg1
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-jpeg1
+- reg = [{'hex': '0x6500c000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/isp
+- compatible = {'bytes': 23, 'hex64': '6973702c7438313031006973702c73356c383936307800'}
+- iommu-parent = {'u32': 166, 'hex': '0xa6'}
+- name = {'u32': 7369577, 'hex': '0x707369'}
+- reg = [{'hex': '0x2a000000'}, {'hex': '0x4000000'}, {'hex': '0x3b700000'}, {'hex': '0x80000'}, {'hex': '0x3c260000'}, {'hex': '0x4000'}, {'hex': '0x3c280000'}, {'hex': '0x4000'}, {'hex': '0x3c290000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dart-isp
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-isp
+- reg = [{'hex': '0x2c0e8000'}, {'hex': '0x4000'}, {'hex': '0x2c0f4000'}, {'hex': '0x4000'}, {'hex': '0x2c0fc000'}, {'hex': '0x4000'}, {'hex': '0x2c0f0000'}, {'hex': '0x4000'}, {'hex': '0x2c0f8000'}, {'hex': '0x4000'}, {'hex': '0x2c0ec000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/ave
+- compatible = ave2
+- iommu-parent = {'u32': 169, 'hex': '0xa9'}
+- name = {'u32': 6649441, 'hex': '0x657661'}
+- reg = [{'hex': '0x67100000'}, {'hex': '0x45c000'}, {'hex': '0x67800000'}, {'hex': '0x800000'}, {'hex': '0x67050000'}, {'hex': '0x8000'}, {'hex': '0x3b708000'}, {'hex': '0x4000'}, {'hex': '0x66000000'}, {'hex': '0x1000000'}]
+
+## /device-tree/arm-io/dart-ave
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-ave
+- reg = [{'hex': '0x67040000'}, {'hex': '0x4000'}, {'hex': '0x67030000'}, {'hex': '0x4000'}, {'hex': '0x67020000'}, {'hex': '0x4000'}, {'hex': '0x67044000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/avd
+- compatible = avd,t8101
+- iommu-parent = {'u64': 743029342380, 'hex': '0xad000000ac'}
+- name = {'u32': 6583905, 'hex': '0x647661'}
+- reg = [{'hex': '0x68000000'}, {'hex': '0x1404000'}]
+
+## /device-tree/arm-io/dart-avd
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-avd
+- reg = [{'hex': '0x69010000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/ane
+- compatible = ane,t8020
+- iommu-parent = {'u32': 176, 'hex': '0xb0'}
+- name = {'u32': 6647393, 'hex': '0x656e61'}
+- reg = [{'hex': '0x6a000000'}, {'hex': '0x2000000'}, {'hex': '0x3b700000'}, {'hex': '0x80000'}]
+
+## /device-tree/arm-io/dart-ane
+- compatible = dart,t8020
+- dart-options = {'u32': 5, 'hex': '0x5'}
+- name = dart-ane
+- reg = [{'hex': '0x6b800000'}, {'hex': '0x4000'}, {'hex': '0x6b810000'}, {'hex': '0x4000'}, {'hex': '0x6b820000'}, {'hex': '0x4000'}, {'hex': '0x6b804000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dcp
+- compatible = iop,ascwrap-v4
+- iommu-parent = {'u32': 149, 'hex': '0x95'}
+- name = {'u32': 7365476, 'hex': '0x706364'}
+- reg = [{'hex': '0x30c00000'}, {'hex': '0x6c000'}, {'hex': '0x30850000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/sgx
+- compatible = gpu,t8101
+- name = {'u32': 7890803, 'hex': '0x786773'}
+- reg = [{'hex': '0x4000000'}, {'hex': '0x4000000'}, {'hex': '0x4d00000'}, {'hex': '0x20000'}]
+
+## /device-tree/arm-io/gfx-asc
+- compatible = iop,ascwrap-v4
+- iommu-parent = {'u32': 183, 'hex': '0xb7'}
+- name = {'u64': 27992883906242151, 'hex': '0x6373612d786667'}
+- reg = [{'hex': '0x6400000'}, {'hex': '0x6c000'}, {'hex': '0x6050000'}, {'hex': '0x8'}]
+
+## /device-tree/arm-io/admac-sio
+- compatible = admac,t8101
+- iommu-parent = {'u32': 99, 'hex': '0x63'}
+- name = admac-sio
+- reg = [{'hex': '0x38200000'}, {'hex': '0x34000'}, {'hex': '0x3d2a8000'}, {'hex': '0x8'}]
+
+## /device-tree/arm-io/admac-aop-audio
+- compatible = admac,t8101
+- iommu-parent = {'u32': 78, 'hex': '0x4e'}
+- name = [{'hex': '0x6f612d63616d6461'}, {'hex': '0x6f696475612d70'}]
+- reg = [{'hex': '0x4a980000'}, {'hex': '0x34000'}, {'hex': '0x3d2a8000'}, {'hex': '0x8'}]
+
+## /device-tree/arm-io/apcie/pci-bridge1
+- compatible = apcie-bridge
+- function-dart_force_active = {'u64': 5071444005263245532, 'hex': '0x46616374000000dc'}
+- function-dart_release_sid = {'u64': 6003972767769166044, 'hex': '0x5352656c000000dc'}
+- function-dart_request_sid = {'u64': 6003972789244002524, 'hex': '0x53526571000000dc'}
+- function-dart_self = {'u64': 6009328463138259164, 'hex': '0x53656c66000000dc'}
+- name = pci-bridge1
+
+## /device-tree/arm-io/apcie/pci-bridge1/wlan
+- compatible = [{'hex': '0x6963702d6e616c77'}, {'hex': '0x3833346d63622c65'}, {'hex': '0x702d6e616c770037'}, {'hex': '0x6d63622c656963'}]
+- iommu-parent = {'u32': 221, 'hex': '0xdd'}
+- name = wlan
+
+## /device-tree/arm-io/apcie/pci-bridge1/bluetooth-pcie
+- compatible = [{'hex': '0x6963702d6e616c77'}, {'hex': '0x3833346d63622c65'}, {'hex': '0x702d6e616c770037'}, {'hex': '0x6d63622c656963'}]
+- iommu-parent = {'u32': 222, 'hex': '0xde'}
+- name = bluetooth-pcie
+
+## /device-tree/arm-io/apcie/pci-bridge2
+- compatible = apcie-bridge
+- function-dart_force_active = {'u64': 5071444005263245535, 'hex': '0x46616374000000df'}
+- function-dart_release_sid = {'u64': 6003972767769166047, 'hex': '0x5352656c000000df'}
+- function-dart_request_sid = {'u64': 6003972789244002527, 'hex': '0x53526571000000df'}
+- function-dart_self = {'u64': 6009328463138259167, 'hex': '0x53656c66000000df'}
+- name = pci-bridge2
+
+## /device-tree/arm-io/apcie/pci-bridge2/baseband-pcie
+- iommu-parent = {'u32': 224, 'hex': '0xe0'}
+- name = baseband-pcie
+
+## /device-tree/arm-io/dart-apcie1
+- compatible = dart,t8020
+- dart-options = {'u32': 23, 'hex': '0x17'}
+- name = dart-apcie1
+- reg = [{'hex': '0x602008000'}, {'hex': '0x4000'}]
+
+## /device-tree/arm-io/dart-apcie2
+- compatible = dart,t8020
+- dart-options = {'u32': 23, 'hex': '0x17'}
+- name = dart-apcie2
+- reg = [{'hex': '0x603008000'}, {'hex': '0x4000'}]
+
+## /device-tree/product
+- exclaves-enabled = {'u32': 0, 'hex': '0x0'}
+- has-exclaves = {'u32': 0, 'hex': '0x0'}
+- name = {'u64': 32760453145784944, 'hex': '0x746375646f7270'}
+
